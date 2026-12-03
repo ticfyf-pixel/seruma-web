@@ -416,7 +416,7 @@
       body = '<h3 id="q-title" tabindex="-1">Tu <em class="accent">esquema</em> sugerido</h3><p class="q-summary">' + esc(scheme(answers)) + "</p>" +
         '<div class="q-actions"><a class="btn" id="q-wa" data-send target="_blank" rel="noopener" href="' + esc(waHref(text)) + '">Enviar por WhatsApp</a>' +
         '<a class="btn btn-line q-back" id="q-mail" data-send href="' + esc("mailto:" + SERUMA_MAIL + "?subject=" + encodeURIComponent("Cotización SERUMA") + "&body=" + encodeURIComponent(text)) + '">Enviar por correo</a></div>' +
-        '<p class="q-note">El correo de destino sigue en confirmación: <span class="confirm">[CONFIRMAR]</span> ' + esc(SERUMA_MAIL) + ".</p>" +
+        '<p class="q-note">También puede escribir a ' + esc(SERUMA_MAIL) + ".</p>" +
         '<div class="q-nav"><button type="button" class="btn btn-line q-back" data-back>Atrás</button></div>';
     } else {
       body = '<h3 id="q-title" tabindex="-1">' + esc(step.ask) + "</h3>";
