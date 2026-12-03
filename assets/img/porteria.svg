@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Espacio para foto de personal en portería">
+  <rect width="400" height="500" fill="#183C84"/>
+  <rect x="28" y="28" width="344" height="444" fill="none" stroke="#CDB873" stroke-width="1.2" opacity=".45"/>
+  <path d="M40 390 C120 330 200 430 280 360 S360 300 400 340" fill="none" stroke="#CDB873" stroke-width="3" opacity=".55"/>
+  <path d="M0 430 C80 400 160 460 240 420 S340 380 400 410" fill="none" stroke="#CDB873" stroke-width="2" opacity=".28"/>
+</svg>
